@@ -1,0 +1,11 @@
+dataops_profile:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      user: user
+      password: password
+      dbname: dataops
+      schema: public
+      port: 5432

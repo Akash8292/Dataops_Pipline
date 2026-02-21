@@ -1,0 +1,9 @@
+name: 'dataops_project'
+version: '1.0'
+profile: 'dataops_profile'
+
+model-paths: ["models"]
+
+models:
+  dataops_project:
+    +materialized: table
